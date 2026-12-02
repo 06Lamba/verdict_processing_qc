@@ -72,7 +72,7 @@ Repeat these steps for each fit: run `verdict_classic_tikhonov_roi.m` for classi
 
 ## Recording the result
 
-A fit passes only if the fIC median is below 0.1 **and** the fEES median is above 0.9 in the same ROI. Record one row per fit in the aspire_option_component_checklist.xlxs spread sheet, copying the values from the summary line at the bottom of the viewer.
+A fit passes only if the fIC median is below 0.1 **and** the fEES median is above 0.9 in the same ROI. Record one row per fit in the `aspire_optional_component_checklist.xlxs` spread sheet, copying the values from the summary line at the bottom of the viewer.
 
 | Fit | Slice | ROI voxels | fIC median | fEES median | Result |
 | --- | --- | --- | --- | --- | --- |
