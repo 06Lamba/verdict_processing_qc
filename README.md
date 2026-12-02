@@ -1,6 +1,6 @@
 # SOP: VERDICT bladder ROI QA check
 
-Dec 2, 2026 · @Ali
+Dec 2, 2026
 
 ## Purpose and pass criteria
 
