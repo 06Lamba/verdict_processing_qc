@@ -72,12 +72,12 @@ Repeat these steps for each fit: run `verdict_classic_tikhonov_roi.m` for classi
 
 ## Recording the result
 
-A fit passes only if the fIC median is below 0.1 **and** the fEES median is above 0.9 in the same ROI. Record one row per fit, copying the values from the summary line at the bottom of the viewer.
+A fit passes only if the fIC median is below 0.1 **and** the fEES median is above 0.9 in the same ROI. Record one row per fit in the aspire_option_component_checklist.xlxs spread sheet, copying the values from the summary line at the bottom of the viewer.
 
-| Scan / dataset | Fit | Slice | ROI voxels | fIC median | fEES median | Result |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | classic\_tikhonov |  |  |  |  |  |
-|  | fast\_lsq |  |  |  |  |  |
+| Fit | Slice | ROI voxels | fIC median | fEES median | Result |
+| --- | --- | --- | --- | --- | --- |
+| Classic VERDICT |  |  |  |  |  |
+| Fast VERDICT |  |  |  |  |  |
 
 If a fit fails, first check that the ROI is fully inside the bladder on every map and try the slice where the bladder is largest. If it still fails, record it as Fail and keep a screenshot of the viewer window. The latest results can also be read in MATLAB with `get(gcf, 'UserData')` while the viewer window is selected.
 
