@@ -1,4 +1,4 @@
-# SOP: VERDICT bladder ROI QC check
+# VERDICT bladder ROI QC check
 
 Dec 2, 2026
 
